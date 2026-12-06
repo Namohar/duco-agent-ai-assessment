@@ -13,7 +13,7 @@ pip install -r requirements.txt
 uvicorn backend.duco.main:app --reload
 ```
 
-Open http://127.0.0.1:8000/docs. The API runs without paid services or credentials. Example inputs may be placed in `demo_inputs/`; supported formats are PNG/JPG/PDF/TXT. `.env.example` documents optional integrations.
+Open http://127.0.0.1:8000/ for the case dashboard, or http://127.0.0.1:8000/docs for the API explorer. The API runs without paid services or credentials. Supported intake formats are PNG/JPG/PDF/TXT.
 
 ## Architecture
 
