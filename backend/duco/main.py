@@ -1,4 +1,5 @@
 from fastapi import FastAPI, UploadFile, HTTPException
+from fastapi.responses import HTMLResponse
 from decimal import Decimal
 from pathlib import Path
 import uuid, json
@@ -6,6 +7,11 @@ import uuid, json
 app = FastAPI(title="DuCO-Agent", description="Local, assumption-driven COB demo")
 DATA = Path("data")
 DATA.mkdir(exist_ok=True)
+BASE_DIR = Path(__file__).resolve().parent
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+def dashboard():
+    return (BASE_DIR / "dashboard.html").read_text()
 
 @app.get("/health")
 def health(): return {"status":"ok", "mode":"local demo"}
