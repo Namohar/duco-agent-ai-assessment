@@ -1,0 +1,7 @@
+{
+  "notice": "Synthetic editable assessment assumptions only; not real coverage.",
+  "plans": [
+    {"id":"A","insurer":"Insurer1","employee":"Priya","members":["Priya","Aarav"],"coverage_dates":null,"network_status":null,"sum_insured_inr":null,"remaining_limit_inr":null,"deductible_inr":null,"copay_percent":null,"coinsurance_percent":null,"sublimits":{},"exclusions":[],"waiting_periods":[],"preauth_required":null,"cob_rule":null,"deductible_rollover":null,"secondary_considers_disallowed":null,"source":"Unspecified; fill before calculating."},
+    {"id":"B","insurer":"Insurer2","employee":"Aarav","members":["Aarav","Priya"],"coverage_dates":null,"network_status":null,"sum_insured_inr":null,"remaining_limit_inr":null,"deductible_inr":null,"copay_percent":null,"coinsurance_percent":null,"sublimits":{},"exclusions":[],"waiting_periods":[],"preauth_required":null,"cob_rule":null,"deductible_rollover":null,"secondary_considers_disallowed":null,"source":"Unspecified; fill before calculating."}
+  ]
+}
